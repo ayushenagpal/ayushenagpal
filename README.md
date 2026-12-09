@@ -21,5 +21,5 @@ currently turning “wait, this would be cool” and “ugh, why doesn’t this 
 
 when i'm not building, i'm probably biking somewhere, trying a new side quest, or documenting it on the internet.
 
-[website](ayushenagpal.com) · [linkedin](https://www.linkedin.com/in/ayushe-nagpal/)
+[website](https://ayushenagpal.com) · [linkedin](https://www.linkedin.com/in/ayushe-nagpal/)
 
